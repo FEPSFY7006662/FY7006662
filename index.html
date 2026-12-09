@@ -102,18 +102,13 @@
       </button>
       <script>
 
-      
-
-
-
-  const element = document.getElementById('content');
-  const text = element.innerText.trim();
-  
-  // Split by one or more whitespace characters; return 0 if empty
-  const words = text ? text.split(/\s+/).length : 0;
-  
-  document.getElementById('count').textContent = words; 
-
+        document.addEventListener('DOMContentLoaded', () => {
+    const element = document.getElementById('content');
+    const text = element.innerText.trim();
+    const words = text ? text.split(/\s+/).length : 0;
+    
+    document.getElementById('count').textContent = words;
+  });
 
        
            async function getLastUpdatedTime() {
