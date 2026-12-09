@@ -111,15 +111,6 @@
      
 
          <script>
-
-        document.addEventListener('DOMContentLoaded', () => {
-    const element = document.getElementById('content');
-    const text = element.innerText.trim();
-    const words = text ? text.split(/\s+/).length : 0;
-    
-    document.getElementById('count').textContent = words;
-  });
-
        
            async function getLastUpdatedTime() {
                const username = 'FEPSF7006662';
@@ -149,17 +140,23 @@
                // Initial load to display the time on page load
                window.onload = getLastUpdatedTime; 
 
-          // Function to calculate and display word count for a specified section
-          function displayWordCount(sectionId, outputId) {
-           // Get the text content from the specified section 
-           const text = document.getElementById(sectionId).textContent;
-           // Split text into words based on spaces and filter out any empty strings 
-           const wordArray = text.trim().split(/\s+/);
-           // Count the words
-           const wordCount = wordArray.length;
-           // Return the word count for summing purposes 
-           return WordCount;
-          }
+      // Function to calculate and return word count for a specified section
+function getWordCount(sectionId) {
+  const section = document.getElementById(sectionId);
+  if (!section) return 0;
+
+  // Gets text from regular tags (.textContent) or inputs/textareas (.value)
+  const rawText = section.value !== undefined ? section.value : section.textContent;
+  const text = rawText.trim();
+
+  // Return 0 if empty, otherwise count words
+  const wordCount = text ? text.split(/\s+/).length : 0;
+
+  // Fixed lowercase 'w' to match the variable above
+  return wordCount;
+}
+
+
           // Function to calculate and display total word count from selected sections 
           function displayTotalWordCount() {
            // Calculate word count for each section and accumulate the total 
