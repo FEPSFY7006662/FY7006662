@@ -1,11 +1,9 @@
+<!DOCTYPE html>
 
 
- <!DOCTYPE html>
-
-</script>
   <html> 
 
-      <head>
+     
          <head>
          <img src="WebBanner2026.png" alt="Banner" width="1200" height="300">
           <h1>ENG0018 Computer Laboratory 2026/27</h1>
@@ -70,9 +68,7 @@
         <td><a href=#References">References</td>
       </tr>
       </table>
-      </body>
-
-
+      
 
 
 
@@ -85,7 +81,7 @@
        Analysing lithium-ion technology reveals the trade-offs between energy density, charging speed, lifespan, and safety. Comparing commercial chemistries, NMC, LFP, and sodium-ion, alongside systems-level cooling requirements and next-generation designs like solid-state and lithium–sulphur shows that no single chemistry wins on every criterion. Rather than chasing one universal battery, solving the energy bottleneck requires matching specialised battery systems to every specific application.
       </P>
 
-       <p>Abstract Word count: <span id="count"></span></p>
+       
        
       <h3 id="Introduction">Introduction</h3>
       <p id="Introduction_InText">
@@ -95,50 +91,101 @@
      progress remains slow. So, the question remains: can we build the ‘perfect’ battery, and how do we break through this energy bottleneck?  </p>
 
       
-      <h3 id="Analysis and Discussion">Analysis and discussion</h3>
-      <p id="Analysis_InText">
-    
-        How the lithium-ion battery works and battery trilemma
+      <h3 id="Analysis and Discussion">Analysis and Discussion</h3>
+<div id="Analysis_InText">
 
-In order to understand why building a better battery is so hard, we have to look at the lithium-ion battery. It powers everything from smartphones to electric cars because lith-ium is the lightest metal and has the lowest reduction potential of any element, which creates a high electrical voltage inside a battery cell (Nitta et al., 2015). A battery con-sists of an anode, a cathode, a separator, and a liquid electrolyte (Deng, 2015). When you use your phone or drive an EV, lithium ions swim through the liquid electrolyte from the anode to the cathode while electrons travel through the device's wires to power it (Deng, 2015).
-This brings us to the battery trilemma, which is the constant trade-off between energy density (or performance), cost, and safety, where improving one almost always com-promises another 
-(Yang & Wang, 2018). For example, to make a battery hold more en-ergy (higher specific energy, measured in Wh/kg), engineers pack thicker layers of active material onto the electrodes.
-However, this means ions have to travel much further, which slows down charging (Yang & Wang, 2018). If you try to speed them up with fast charging, they pile up on the anode surface and 
-form sharp metallic needles called den-drites (Yang & Wang, 2018). Dendrites eat up the battery's lifespan and can poke through the separator, causing a short circuit and fire, making this
-unsafe (Deng, 2015; Yang & Wang, 2018).
-Comparing battery chemistry 
-We can’t get max energy, safety, and cheap costs in the same battery chemistry. So currently, engineers pick between three main options:
+  <h4>How the Lithium-Ion Battery Works and the Battery Trilemma</h4>
+  <p>
+    In order to understand why building a better battery is so hard, we have to look at the lithium-ion battery. It powers everything from smartphones to electric cars because lithium is the lightest metal and has the lowest reduction potential of any element, which creates a high electrical voltage inside a battery cell (Nitta et al., 2015). A battery consists of an anode, a cathode, a separator, and a liquid electrolyte (Deng, 2015). When you use your phone or drive an EV, lithium ions swim through the liquid electrolyte from the anode to the cathode while electrons travel through the device's wires to power it (Deng, 2015).
+  </p>
+  <p>
+    This brings us to the battery trilemma, which is the constant trade-off between energy density (or performance), cost, and safety, where improving one almost always compromises another (Yang &amp; Wang, 2018). For example, to make a battery hold more energy (higher specific energy, measured in Wh/kg), engineers pack thicker layers of active material onto the electrodes. However, this means ions have to travel much further, which slows down charging (Yang &amp; Wang, 2018). If you try to speed them up with fast charging, they pile up on the anode surface and form sharp metallic needles called dendrites (Yang &amp; Wang, 2018). Dendrites eat up the battery's lifespan and can poke through the separator, causing a short circuit and fire, making this unsafe (Deng, 2015; Yang &amp; Wang, 2018).
+  </p>
 
-Battery Chemistry	Specific Energy	Strengths	Main Trade-Offs & Bottlenecks	 Real-World Use
-NMC (Nickel Man-ganese Cobalt)	Up to ~255 Wh/kg (IEA, 2026)	High energy density; compact and light-weight (Busta, 2025)	Expensive scarce metals (co-balt/nickel); higher risk of overheating and thermal runaway (Busta, 2025)	Long-range electric vehi-cles and port-able electron-ics
-LFP (Lithium Iron Phosphate))	Up to ~205 Wh/kg (IEA, 2026)	Cheap, abundant materials; very safe; lasts 2,000+ charge cy-cles (Busta, 2025)	Heavier and bulkier; holds less energy per kilogram than NMC (Busta, 2025)	Standard-range EVs and stationary so-lar/wind grid storage
-Sodium-Ion	Up to ~175 Wh/kg (IEA, 2026)	Uses abun-dant salt; keeps >90% capacity at −40 °C; strong fire safety (CATL, 2026; IEA, 2026)	Sodium ions are physically heavi-er/larger, cap-ping energy den-sity (IEA, 2026)	Cold-climate vehicles and budget energy storage
-(Specific energy is simply how much electricity a battery can hold compared to how much it weighs (measured in watt-hours per kilogram, or Wh/kg).)
+  <h4>Comparing Battery Chemistries</h4>
+  <p>
+    We can’t get max energy, safety, and cheap costs in the same battery chemistry. So currently, engineers pick between three main options:
+  </p>
 
- Systems level bottlenecks –
-Furthermore, batteries are not just chemicals, they need heavy cooling and systems to make them safe, however this adds dead weight (Deng, 2015). For example, when you are trying to pull heavy 
-power from the battery, the moving ions within the cell create internal resistance causing electrical friction, this generates heat (Tai et al., 2024). The optimal temperature for a safe battery 
-is around room temperature (20 to 40 degrees Celsius) (Yang & Wang, 2018). If temperature gets too cold, the liquid electrolyte thickens causing ions move sluggishly, and lithium plating ruins 
-the cell (Yang & Wang, 2018). If it gets too hot, chemical breakdown speeds up until one overheating cell triggers thermal runaway which is an unstoppable chain reaction of heat and fire that 
-spreads to neighbouring cells, so for example burns the car down (Tai et al., 2024). To prevent this, engineers build Battery Thermal Management Systems (BTMS) using cooling pipes, coolant liquid,
-sensors, and computer chips, paired with a Battery Management System (BMS) that monitors voltage and temperature across every single cell to keep them cool and balanced (Tai et al., 2024). 
-Therefore, the bottleneck in this case is all those pipes, pumps, and metal cases which are heavy and don't store any electricity (Deng, 2015). So even if your battery cells are super light, 
-the safety gear drags down the battery's overall performance.
-Next generation batteries –
-So can new generation batteries fix old problems, or do they come with a set of their own? Scientists are inventing new types of batteries to fix the problems above, but every invention comes with
-its own obstacles.
-        - Solid-State Batteries: These work by replacing the flammable liquid inside a battery with a solid block of ceramic or plastic (Janek & Zeier, 2023). Having no liquid means it is way safer, and it
-       can hold way more energy, around ~393 Wh/kg (Janek & Zeier, 2023). However, batteries physically swell up when you charge them and shrink when you use them. Liquid easily moves around when
-       this happens, but two hard solids crack and pull apart, breaking the connection (Janek & Zeier, 2023).
-        - Lithium–Sulfur & Lithium–Oxygen: Theoretically, these hold 10 times more energy than today’s batteries (~2,600 to 3,500 Wh/kg) (Bruce et al., 2012). However, this only ac-counts for the
-       chemicals, ignoring all the heavy safety and cooling gear (Bruce et al., 2012). In real life, sulfur dissolves and ruins the battery after just a few charges (Bruce et al., 2012).
-Conclusion
-In conclusion, we cannot build a single "perfect" battery because the laws of physics and chemistry force constant compromises. Aiming for maximum energy density increases heat and fire hazard 
- risks, while safer, cheaper materials like LFP and sodium-ion naturally weigh more and hold less energy (Busta, 2025; IEA, 2026). Even next-generation designs like solid-state batteries 
- trade liquid fire hazards for mechanical cracking and manufacturing hurdles (Janek & Zeier, 2023). Therefore, the next step to solving the energy bottleneck is most likely to be less about 
- building a single perfect battery and more about building a family of specialised batteries, using the right battery for the right job, like lightweight cells for electric cars and cheap, 
- durable packs for power grids, backed by better cooling systems and recycling.</p>
-       
+  <table class="w3-table-all w3-bordered" style="width: 100%; margin: 20px 0;">
+    <thead>
+      <tr class="w3-light-grey">
+        <th>Battery Chemistry</th>
+        <th>Specific Energy</th>
+        <th>Strengths</th>
+        <th>Main Trade-Offs &amp; Bottlenecks</th>
+        <th>Real-World Use</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>NMC</strong> (Nickel Manganese Cobalt)</td>
+        <td>Up to ~255 Wh/kg (IEA, 2026)</td>
+        <td>High energy density; compact and lightweight (Busta, 2025)</td>
+        <td>Expensive scarce metals (cobalt/nickel); higher risk of overheating and thermal runaway (Busta, 2025)</td>
+        <td>Long-range electric vehicles and portable electronics</td>
+      </tr>
+      <tr>
+        <td><strong>LFP</strong> (Lithium Iron Phosphate)</td>
+        <td>Up to ~205 Wh/kg (IEA, 2026)</td>
+        <td>Cheap, abundant materials; very safe; lasts 2,000+ charge cycles (Busta, 2025)</td>
+        <td>Heavier and bulkier; holds less energy per kilogram than NMC (Busta, 2025)</td>
+        <td>Standard-range EVs and stationary solar/wind grid storage</td>
+      </tr>
+      <tr>
+        <td><strong>Sodium-Ion</strong></td>
+        <td>Up to ~175 Wh/kg (IEA, 2026)</td>
+        <td>Uses abundant salt; keeps &gt;90% capacity at &minus;40 &deg;C; strong fire safety (CATL, 2026; IEA, 2026)</td>
+        <td>Sodium ions are physically heavier/larger, capping energy density (IEA, 2026)</td>
+        <td>Cold-climate vehicles and budget energy storage</td>
+      </tr>
+    </tbody>
+  </table>
+  <p style="font-size: 13px; font-style: italic; color: #555;">
+    (Specific energy is simply how much electricity a battery can hold compared to how much it weighs, measured in watt-hours per kilogram, or Wh/kg.)
+  </p>
+
+  <h4>Systems-Level Bottlenecks</h4>
+  <p>
+    Furthermore, batteries are not just chemicals, they need heavy cooling and systems to make them safe, however this adds dead weight (Deng, 2015). For example, when you are trying to pull heavy power from the battery, the moving ions within the cell create internal resistance causing electrical friction, this generates heat (Tai et al., 2024). The optimal temperature for a safe battery is around room temperature (20 to 40 degrees Celsius) (Yang &amp; Wang, 2018). If temperature gets too cold, the liquid electrolyte thickens causing ions move sluggishly, and lithium plating ruins the cell (Yang &amp; Wang, 2018).
+  </p>
+  <p>
+    If it gets too hot, chemical breakdown speeds up until one overheating cell triggers thermal runaway which is an unstoppable chain reaction of heat and fire that spreads to neighbouring cells, so for example burns the car down (Tai et al., 2024). To prevent this, engineers build Battery Thermal Management Systems (BTMS) using cooling pipes, coolant liquid, sensors, and computer chips, paired with a Battery Management System (BMS) that monitors voltage and temperature across every single cell to keep them cool and balanced (Tai et al., 2024). Therefore, the bottleneck in this case is all those pipes, pumps, and metal cases which are heavy and don't store any electricity (Deng, 2015). So even if your battery cells are super light, the safety gear drags down the battery's overall performance.
+  </p>
+
+  <h4>Next-Generation Batteries</h4>
+  <p>
+    So can new generation batteries fix old problems, or do they come with a set of their own? Scientists are inventing new types of batteries to fix the problems above, but every invention comes with its own obstacles:
+  </p>
+  <ul>
+    <li>
+      <strong>Solid-State Batteries:</strong> These work by replacing the flammable liquid inside a battery with a solid block of ceramic or plastic (Janek &amp; Zeier, 2023). Having no liquid means it is way safer, and it can hold way more energy, around ~393 Wh/kg (Janek &amp; Zeier, 2023). However, batteries physically swell up when you charge them and shrink when you use them. Liquid easily moves around when this happens, but two hard solids crack and pull apart, breaking the connection (Janek &amp; Zeier, 2023).
+    </li>
+    <li>
+      <strong>Lithium–Sulfur &amp; Lithium–Oxygen:</strong> Theoretically, these hold 10 times more energy than today’s batteries (~2,600 to 3,500 Wh/kg) (Bruce et al., 2012). However, this only accounts for the chemicals, ignoring all the heavy safety and cooling gear (Bruce et al., 2012). In real life, sulfur dissolves and ruins the battery after just a few charges (Bruce et al., 2012).
+    </li>
+  </ul>
+
+  <h3 id="Conclusion">Conclusion</h3>
+  <p>
+    In conclusion, we cannot build a single "perfect" battery because the laws of physics and chemistry force constant compromises. Aiming for maximum energy density increases heat and fire hazard risks, while safer, cheaper materials like LFP and sodium-ion naturally weigh more and hold less energy (Busta, 2025; IEA, 2026). Even next-generation designs like solid-state batteries trade liquid fire hazards for mechanical cracking and manufacturing hurdles (Janek &amp; Zeier, 2023). Therefore, the next step to solving the energy bottleneck is most likely to be less about building a single perfect battery and more about building a family of specialised batteries, using the right battery for the right job, like lightweight cells for electric cars and cheap, durable packs for power grids, backed by better cooling systems and recycling.
+  </p>
+
+</div>
+
+ <h3 id="References">References</h3>
+<ul class="references-list">
+  <li>Bruce, P.G., Freunberger, S.A., Hardwick, L.J. and Tarascon, J.-M. (2012) ‘Li–O2 and Li–S batteries with high energy storage’, <em>Nature Materials</em>, 11(1), pp. 19–29. Available at: <a href="https://nature.com" target="_blank">Nature Materials</a>.</li>
+  <li>Busta, A. (2025) <em>EV Li-Ion Battery Lifecycle Environmental Tradeoffs – NMC vs. LFP</em>. Ann Arbor: University of Michigan Center for Sustainable Systems. Available at: <a href="https://umich.edu" target="_blank">University of Michigan Deep Blue</a>.</li>
+  <li>CATL (2026) <em>CATL and CHANGAN launch world's first mass-production sodium-ion passenger vehicle</em>. Available at: <a href="https://catl.com" target="_blank">CATL Official News</a> (Accessed: 8 December 2026).</li>
+  <li>Deng, D. (2015) ‘Li-ion batteries: basics, progress, and challenges’, <em>Energy Science &amp; Engineering</em>, 3(5), pp. 385–418. Available at: <a href="https://wiley.com" target="_blank">Wiley Online Library</a>.</li>
+  <li>IEA (2026) <em>Sodium-ion battery momentum grows, but challenges remain</em>. Available at: <a href="https://www.iea.org/commentaries/sodium-ion-battery-momentum-grows-but-challenges-remain" target="_blank">International Energy Agency</a> (Accessed: 8 December 2026).</li>
+  <li>Janek, J. and Zeier, W.G. (2023) ‘Challenges in speeding up solid-state battery development’, <em>Nature Energy</em>, 8(3), pp. 230–240. Available at: <a href="https://www.nature.com/articles/s41560-023-01208-9" target="_blank">Nature Energy</a>.</li>
+  <li>Nitta, N., Wu, F., Lee, J.T. and Yushin, G. (2015) ‘Li-ion battery materials: present and future’, <em>Materials Today</em>, 18(5), pp. 252–264. Available at: <a href="https://www.sciencedirect.com/science/article/pii/S1369702114004118" target="_blank">ScienceDirect</a>.</li>
+  <li>Tai, L.D. et al. (2024) ‘A Review on Advanced Battery Thermal Management Systems for Fast Charging in Electric Vehicles’, <em>Batteries</em>, 10(10), 372. Available at: <a href="https://www.mdpi.com/2313-0105/10/10/372" target="_blank">MDPI Batteries</a>.</li>
+  <li>Yang, X.G. and Wang, C.Y. (2018) ‘Understanding the trilemma of fast charging, energy density and cycle life of lithium-ion batteries’, <em>Journal of Power Sources</em>, 402, pp. 489–498. Available at: <a href="https://www.sciencedirect.com/science/article/abs/pii/S0378775318310462" target="_blank">ScienceDirect</a>.</li>
+</ul>
+
      
   
     <!-- //////////////////////////////////////////////////////////////////////////////// -->
@@ -187,7 +234,7 @@ In conclusion, we cannot build a single "perfect" battery because the laws of ph
         alert("Last modified time has been successfully verified from GitHub API.");
     }
     // Initial load to display the time on page load
-    window.onload = getLastUpdatedTime;
+    
 </script>
 
 
@@ -220,5 +267,11 @@ In conclusion, we cannot build a single "perfect" battery because the laws of ph
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
   // Run the function for specific sections and display total count when the page loads
-  window.onload = displayTotalWordCount;
+  window.onload = function() {
+  getLastUpdatedTime();
+  displayTotalWordCount();
+};
+;
 </script>
+</body>
+</html>
