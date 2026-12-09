@@ -170,6 +170,11 @@ function getWordCount(sectionId) {
           // Run the function for specific sections and display total count when the page loads
           window.onload = displayTotalWordCount; 
 
+
+            // 3. CALL the function once the HTML page finishes loading
+document.addEventListener('DOMContentLoaded', () => {
+  displayTotalWordCount();
+});
                      </script> 
 
       </html>
