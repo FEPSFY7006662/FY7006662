@@ -48,23 +48,25 @@
       <body style="background-color:#FFFFFF;margin-left:50px;">
 
       <h3 id="Abstract">Abstract</h3>
-      <p class="ex1">
+      <p id="content">
        Batteries power everything from everyday electronics and transport to renewable energy grids; however, it is incredibly difficult to build the ideal battery as every attempt poses engineering compromises.
        This paper examines whether engineers can build a single "perfect" battery by exploring the physical and chemical bottlenecks inside modern energy storage. 
        Analysing lithium-ion technology reveals the trade-offs between energy density, charging speed, lifespan, and safety. Comparing commercial chemistries, NMC, LFP, and sodium-ion, alongside systems-level cooling requirements and next-generation designs like solid-state and lithium–sulphur shows that no single chemistry wins on every criterion. Rather than chasing one universal battery, solving the energy bottleneck requires matching specialised battery systems to every specific application.
-     
       </P>
+
+       <p>Abstract Word count: <span id="count">0</span></p>
+       
       <h3 id="Introduction">Introduction</h3>
       <p>
-      <pre>
+     
        hdwhdwhdkwehdhhkhdhdhdh
-      </pre>
+      
       </p>
       <h3 id="Analysis and discussion">Analysis and discussion</h3>
       <p>
-      <pre>
+    
         TBDTBD
-      </pre>
+      
       </p>
        
       <!table of contents>
@@ -99,6 +101,21 @@
            Verify Last Modified Time
       </button>
       <script>
+
+      
+
+
+
+  const element = document.getElementById('content');
+  const text = element.innerText.trim();
+  
+  // Split by one or more whitespace characters; return 0 if empty
+  const words = text ? text.split(/\s+/).length : 0;
+  
+  document.getElementById('count').textContent = words; 
+
+
+       
            async function getLastUpdatedTime() {
                const username = 'FEPSF7006662';
                const repo = 'F7006662';
