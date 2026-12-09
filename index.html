@@ -111,10 +111,7 @@
      
 
          <script>
-               // 3. CALL the function once the HTML page finishes loading
-document.addEventListener('DOMContentLoaded', () => {
-  displayTotalWordCount();
-});
+            
           
            async function getLastUpdatedTime() {
                const username = 'FEPSF7006662';
@@ -174,7 +171,10 @@ function getWordCount(sectionId) {
           // Run the function for specific sections and display total count when the page loads
           window.onload = displayTotalWordCount; 
 
-
+   // 3. CALL the function once the HTML page finishes loading
+document.addEventListener('DOMContentLoaded', () => {
+  displayTotalWordCount();
+});
     
                      </script> 
 
